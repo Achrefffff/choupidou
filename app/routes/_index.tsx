@@ -1,41 +1,50 @@
+import {Cache, withStorefrontRateLimit} from '@shopify/hydrogen';
 import type {Route} from './+types/_index';
-import {envContext} from '~/lib/env';
+import ActionsSection from '~/components/ActionsSection';
+import CommunityPartnersSection from '~/components/CommunityPartnersSection';
+import Hero from '~/components/Hero';
+import SupportDonateSection from '~/components/SupportDonateSection';
+import WhyChoupidouSection from '~/components/WhyChoupidouSection';
+import {storefrontContext} from '~/lib/context';
+import {HOME_STOREFRONT_QUERY} from '~/lib/queries.server';
 
-export const meta: Route.MetaFunction = () => [
-  {title: 'Choupidou — Boutique officielle'},
+export const meta: Route.MetaFunction = ({data}) => [
+  {title: data?.shop?.name || 'Choupidou'},
   {
     name: 'description',
-    content: 'Storefront Shopify Hydrogen 2026-10 pour l’association Choupidou.',
+    content:
+      data?.shop?.description ||
+      "Association d'intérêt général, Choupidou reconnecte les enfants hospitalisés avec leurs familles et proches grâce à la technologie et à la solidarité.",
   },
 ];
 
-export async function loader({context}: Route.LoaderArgs) {
-  const env = context.get(envContext);
-  const storeDomain = env?.PUBLIC_STORE_DOMAIN || 'mock.shop';
+export const loader = withStorefrontRateLimit(
+  async ({context}: Route.LoaderArgs) => {
+    const storefront = context.get(storefrontContext);
+    const {data, errors} = await storefront.graphql(HOME_STOREFRONT_QUERY, {
+      cache: Cache.short(),
+    });
 
-  return {
-    storeDomain,
-    isMockShop: !env?.PUBLIC_STORE_DOMAIN,
-  };
-}
+    if (errors?.length) {
+      console.error('Storefront API GraphQL errors:', errors);
+    }
 
-export default function Index({loaderData}: Route.ComponentProps) {
+    return {
+      shop: data?.shop ?? null,
+      collections: data?.collections?.nodes ?? [],
+      products: data?.products?.nodes ?? [],
+    };
+  },
+);
+
+export default function Index() {
   return (
-    <main className="mx-auto flex min-h-screen max-w-3xl flex-col items-center justify-center px-6 text-center">
-      <span className="rounded-full bg-neutral-100 px-3 py-1 text-xs font-medium text-neutral-700">
-        Shopify Hydrogen 2026-10 · React Router 7 · Oxygen
-      </span>
-      <h1 className="mt-6 text-4xl font-semibold tracking-tight">Choupidou</h1>
-      <p className="mt-4 text-base text-neutral-600">
-        Storefront initialisé et prêt pour le développement.
-      </p>
-      <p className="mt-2 text-sm text-neutral-500">
-        Source actuelle :{' '}
-        <code className="rounded bg-neutral-100 px-1.5 py-0.5 font-mono text-xs text-neutral-800">
-          {loaderData.storeDomain}
-        </code>
-        {loaderData.isMockShop ? ' (mode mock.shop)' : ''}
-      </p>
+    <main className="min-h-screen">
+      <Hero />
+      <WhyChoupidouSection />
+      <ActionsSection />
+      <SupportDonateSection />
+      <CommunityPartnersSection />
     </main>
   );
 }

@@ -1,1 +1,167 @@
 @import "tailwindcss";
+@source ".";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --color-sand-50: #fdf8ee;
+  --color-sand-100: #f8eedc;
+  --color-sand-200: #efe1c6;
+
+  --color-choupidou-pink: #ec4189;
+  --color-choupidou-blue: #5272ff;
+  --color-choupidou-coral: #f15b67;
+  --color-choupidou-sun: #ffb84d;
+  --color-choupidou-ink: #1f2937;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-sand-50);
+    color: var(--color-choupidou-ink);
+    font-family: var(--font-sans);
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--color-sand-50);
+    background-image:
+      radial-gradient(
+        65% 50% at 92% 4%,
+        rgba(255, 214, 138, 0.42) 0%,
+        rgba(253, 248, 238, 0) 68%
+      ),
+      radial-gradient(
+        55% 45% at 10% 92%,
+        rgba(248, 232, 206, 0.55) 0%,
+        rgba(253, 248, 238, 0) 70%
+      );
+    background-attachment: fixed;
+  }
+}
+
+.side-rays {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.side-rays__canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+@keyframes choupidou-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.choupidou-float {
+  animation: choupidou-float 5.5s ease-in-out infinite;
+}
+
+.choupidou-float-delayed {
+  animation: choupidou-float 6.2s ease-in-out 1.2s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .choupidou-float,
+  .choupidou-float-delayed {
+    animation: none;
+  }
+}
+
+/* Delicate single-arc bottom curve + subtle dissolve into the sunlit sand canvas */
+.choupidou-wave-photo {
+  clip-path: url(#choupidou-wave-clip);
+}
+
+.choupidou-photo-blend {
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 1) 76%,
+    rgba(0, 0, 0, 0.78) 90%,
+    rgba(0, 0, 0, 0.15) 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 1) 76%,
+    rgba(0, 0, 0, 0.78) 90%,
+    rgba(0, 0, 0, 0.15) 100%
+  );
+}
+
+/* Smooth infinite partner logo marquee */
+.choupidou-marquee-mask {
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 8%,
+    black 92%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 8%,
+    black 92%,
+    transparent 100%
+  );
+}
+
+@keyframes choupidou-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.choupidou-marquee-track {
+  animation: choupidou-marquee 34s linear infinite;
+}
+
+.choupidou-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .choupidou-marquee-track {
+    animation: none;
+  }
+}
+
+.lanyard {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.lanyard-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
