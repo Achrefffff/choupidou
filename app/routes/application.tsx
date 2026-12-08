@@ -168,6 +168,22 @@ export default function ApplicationPage() {
                 <span>Accéder à Choupidou Famille</span>
                 <span aria-hidden="true">↗</span>
               </a>
+              <a
+                href={PLAY_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-full bg-choupidou-ink px-6 py-3 text-sm font-bold text-white shadow-[0_10px_24px_rgba(31,41,55,0.22)] transition-all hover:-translate-y-0.5 hover:bg-black sm:text-base"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  className="h-4 w-4"
+                  aria-hidden="true"
+                >
+                  <path d="M3.609 1.814 13.792 12 3.61 22.186a1.65 1.65 0 0 1-.61-1.29V3.104c0-.51.233-.973.609-1.29Zm11.253 11.253 2.536 2.536-11.09 6.322 8.554-8.858Zm3.748-1.99 2.382 1.358c.81.462.81 1.628 0 2.09l-2.382 1.358-2.675-2.403 2.675-2.403ZM6.308 2.075l11.09 6.322-2.536 2.536-8.554-8.858Z" />
+                </svg>
+                <span>Google Play</span>
+              </a>
               <Link
                 to="/contact"
                 className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border border-sand-200 bg-white/80 px-6 py-3 text-sm font-semibold text-choupidou-ink backdrop-blur-md transition-colors hover:border-choupidou-pink/45 hover:bg-white hover:text-choupidou-pink sm:text-base"
