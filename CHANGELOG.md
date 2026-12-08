@@ -4,6 +4,18 @@ Toutes les évolutions notables du nouveau site de l'association **Choupidou** s
 
 ---
 
+## [0.2.0] — 2026-12-08
+
+### Nouvelles pages (100 % des liens du site actifs, zéro 404)
+- **L'application (`/application`)** : page mobile-first avec ancres (`#familles`, `#soignants`, `#securite`, `#faq`), bascule tactile *Choupidou Famille* ↔ *Choupidou Soignant*, parcours en 4 étapes, garanties sécurité (zéro donnée médicale) et FAQ interactive.
+- **Boutique solidaire (`/boutique`)** : page *Bientôt disponible* sobre avec inscription d'alerte à l'ouverture et liens vers le don et nos actions.
+- **Choupiblog & Actualités (`/actualites` & `/actualites/:handle`)** : connecté en direct au blog Shopify `CHOUPIBLOG` (`choupinews`), recherche instantanée, filtres thématiques, extraction automatique des vrais auteurs signés en début d'article, barre de progression de lecture, partage en 1 clic et typographie éditoriale dédiée.
+- **Faire un don (`/faire-un-don`)** : simulateur interactif 66 % déductible (ponctuel/mensuel), badge officiel Intérêt général, lien direct HelloAsso + formulaire HelloAsso intégrable à la demande.
+- **Contact (`/contact`)** : formulaire mobile-first avec sélection du motif (Hôpital, Famille, Partenariat, Bénévolat, Presse) et accès rapides.
+- **Mentions légales (`/mentions-legales`) & Politique de confidentialité RGPD (`/confidentialite`)** : informations officielles de l'association Choupidou, engagement zéro donnée médicale et droits RGPD.
+
+---
+
 ## [0.1.0] — 2026-12-04
 
 ### Architecture & Déploiement

@@ -165,3 +165,147 @@
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
+/* Editorial article typography for Shopify rich HTML content */
+.choupidou-prose {
+  color: rgba(31, 41, 55, 0.86);
+  font-size: 1.0625rem;
+  line-height: 1.8;
+}
+
+.choupidou-prose > * + * {
+  margin-top: 1.35rem;
+}
+
+.choupidou-prose h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.55rem;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-choupidou-ink);
+}
+
+.choupidou-prose h3 {
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--color-choupidou-ink);
+}
+
+.choupidou-prose h4 {
+  margin-top: 1.5rem;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--color-choupidou-ink);
+}
+
+.choupidou-prose p {
+  margin-top: 1.15rem;
+}
+
+.choupidou-prose strong,
+.choupidou-prose b {
+  font-weight: 700;
+  color: var(--color-choupidou-ink);
+}
+
+.choupidou-prose a {
+  color: var(--color-choupidou-blue);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(82, 114, 255, 0.35);
+  text-underline-offset: 4px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.choupidou-prose a:hover {
+  color: var(--color-choupidou-pink);
+  text-decoration-color: var(--color-choupidou-pink);
+}
+
+.choupidou-prose ul,
+.choupidou-prose ol {
+  padding-left: 1.35rem;
+  margin-top: 1.15rem;
+}
+
+.choupidou-prose ul {
+  list-style-type: disc;
+}
+
+.choupidou-prose ol {
+  list-style-type: decimal;
+}
+
+.choupidou-prose li {
+  margin-top: 0.45rem;
+  padding-left: 0.25rem;
+}
+
+.choupidou-prose li::marker {
+  color: var(--color-choupidou-pink);
+  font-weight: 700;
+}
+
+.choupidou-prose blockquote {
+  margin-top: 1.75rem;
+  margin-bottom: 1.75rem;
+  border-left: 3px solid var(--color-choupidou-pink);
+  padding: 0.35rem 0 0.35rem 1.25rem;
+  font-size: 1.125rem;
+  font-style: italic;
+  font-weight: 500;
+  color: var(--color-choupidou-ink);
+}
+
+.choupidou-prose img {
+  margin-top: 1.75rem;
+  margin-bottom: 1.75rem;
+  width: 100%;
+  height: auto;
+  border-radius: 1.25rem;
+  box-shadow: 0 16px 38px rgba(31, 41, 55, 0.1);
+}
+
+.choupidou-prose hr {
+  margin-top: 2.25rem;
+  margin-bottom: 2.25rem;
+  border: 0;
+  border-top: 1px solid var(--color-sand-200);
+}
+
+.choupidou-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+  font-size: 0.92rem;
+  display: block;
+  overflow-x: auto;
+}
+
+.choupidou-prose th,
+.choupidou-prose td {
+  border-bottom: 1px solid var(--color-sand-200);
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+}
+
+.choupidou-prose th {
+  font-weight: 700;
+  color: var(--color-choupidou-ink);
+}
+
+@media (min-width: 640px) {
+  .choupidou-prose {
+    font-size: 1.125rem;
+    line-height: 1.85;
+  }
+
+  .choupidou-prose h2 {
+    font-size: 1.75rem;
+  }
+}
