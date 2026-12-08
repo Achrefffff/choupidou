@@ -4,6 +4,9 @@ import type {Route} from './+types/application';
 
 const APP_VIDEO_URL = 'https://video.choupidou.org/';
 
+const PLAY_STORE_URL =
+  'https://play.google.com/store/apps/details?id=com.choupidou.soignant';
+
 const FAMILY_PHOTO =
   'https://cdn.shopify.com/s/files/1/0927/4061/6570/files/nosactions.png?v=1775631087&width=900';
 
@@ -88,11 +91,6 @@ const FAQ_ITEMS = [
     question: 'Qui peut voir les photos et vidéos de mon enfant ?',
     answer:
       "Uniquement le référent familial et les proches qu'il choisit d'inviter (parents, frères et sœurs, grands-parents, oncles et tantes). L'espace est privé et protégé par authentification.",
-  },
-  {
-    question: 'Faut-il télécharger une application sur mon téléphone de parent ?',
-    answer:
-      "Pas nécessairement : Choupidou Famille est une application web accessible directement depuis n'importe quel smartphone, tablette ou ordinateur sur video.choupidou.org.",
   },
   {
     question:
@@ -296,10 +294,11 @@ export default function ApplicationPage() {
                     </div>
                     <div className="py-3">
                       <dt className="font-bold text-choupidou-ink">
-                        100 % gratuit &amp; sans installation obligatoire
+                        100 % gratuit pour les familles
                       </dt>
                       <dd className="mt-0.5 text-choupidou-ink/70">
-                        Connexion sécurisée directement sur video.choupidou.org.
+                        Connexion sécurisée directement depuis votre navigateur
+                        sur video.choupidou.org.
                       </dd>
                     </div>
                   </dl>
@@ -333,7 +332,7 @@ export default function ApplicationPage() {
               <>
                 <div className="lg:col-span-6">
                   <p className="text-xs font-bold tracking-[0.14em] text-choupidou-blue uppercase">
-                    Choupidou Soignant · Smartphone Android dédié
+                    Choupidou Soignant · Disponible sur Google Play
                   </p>
                   <h2 className="mt-2 text-2xl font-bold tracking-tight text-choupidou-ink sm:text-3xl">
                     Pensée pour alléger le quotidien des équipes.
@@ -373,12 +372,28 @@ export default function ApplicationPage() {
                     </div>
                   </dl>
 
-                  <div className="mt-6">
+                  <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+                    <a
+                      href={PLAY_STORE_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-[46px] items-center justify-center gap-2.5 rounded-full bg-choupidou-ink px-5 py-3 text-sm font-bold text-white shadow-[0_8px_22px_rgba(31,41,55,0.22)] transition-all hover:-translate-y-0.5 hover:bg-black"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        className="h-4 w-4"
+                        aria-hidden="true"
+                      >
+                        <path d="M3.609 1.814 13.792 12 3.61 22.186a1.65 1.65 0 0 1-.61-1.29V3.104c0-.51.233-.973.609-1.29Zm11.253 11.253 2.536 2.536-11.09 6.322 8.554-8.858Zm3.748-1.99 2.382 1.358c.81.462.81 1.628 0 2.09l-2.382 1.358-2.675-2.403 2.675-2.403ZM6.308 2.075l11.09 6.322-2.536 2.536-8.554-8.858Z" />
+                      </svg>
+                      <span>Disponible sur Google Play</span>
+                    </a>
                     <Link
                       to="/contact"
-                      className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-choupidou-blue px-6 py-3 text-sm font-bold text-white shadow-[0_8px_22px_rgba(82,114,255,0.3)] transition-all hover:-translate-y-0.5 hover:bg-[#3F60F2]"
+                      className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-full bg-choupidou-blue px-6 py-3 text-sm font-bold text-white shadow-[0_8px_22px_rgba(82,114,255,0.3)] transition-all hover:-translate-y-0.5 hover:bg-[#3F60F2]"
                     >
-                      <span>Demander une démo pour mon service</span>
+                      <span>Demander une démo</span>
                       <span aria-hidden="true">→</span>
                     </Link>
                   </div>
