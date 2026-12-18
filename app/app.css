@@ -4,56 +4,28 @@
 @theme {
   --font-sans: "Outfit", ui-sans-serif, system-ui, -apple-system, sans-serif;
 
-  --color-sand-50: #fdf8ee;
-  --color-sand-100: #f8eedc;
-  --color-sand-200: #efe1c6;
+  --color-sand-50: #ffffff;
+  --color-sand-100: #f6f7fb;
+  --color-sand-200: #e5e7eb;
 
   --color-choupidou-pink: #ec4189;
   --color-choupidou-blue: #5272ff;
   --color-choupidou-coral: #f15b67;
-  --color-choupidou-sun: #ffb84d;
+  --color-choupidou-sun: #f15b67;
   --color-choupidou-ink: #1f2937;
 }
 
 @layer base {
   html {
-    background-color: var(--color-sand-50);
+    background-color: #ffffff;
     color: var(--color-choupidou-ink);
     font-family: var(--font-sans);
   }
 
   body {
     min-height: 100vh;
-    background-color: var(--color-sand-50);
-    background-image:
-      radial-gradient(
-        65% 50% at 92% 4%,
-        rgba(255, 214, 138, 0.42) 0%,
-        rgba(253, 248, 238, 0) 68%
-      ),
-      radial-gradient(
-        55% 45% at 10% 92%,
-        rgba(248, 232, 206, 0.55) 0%,
-        rgba(253, 248, 238, 0) 70%
-      );
-    background-attachment: fixed;
+    background-color: #ffffff;
   }
-}
-
-.side-rays {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
-  pointer-events: none;
-}
-
-.side-rays__canvas {
-  position: absolute;
-  inset: 0;
-  display: block;
-  width: 100%;
-  height: 100%;
 }
 
 @keyframes choupidou-float {

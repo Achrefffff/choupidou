@@ -136,7 +136,7 @@ export default function ContactPage() {
 
             {/* Right: Mobile-First Interactive Form */}
             <div className="lg:col-span-7">
-              <div className="rounded-[2rem] border border-white/95 bg-white/85 p-6 shadow-[0_20px_52px_rgba(31,41,55,0.08)] backdrop-blur-xl sm:p-8">
+              <div className="rounded-[2rem] border border-sand-200/90 bg-white p-6 shadow-[0_16px_44px_rgba(31,41,55,0.07)] sm:p-8">
                 {submitted ? (
                   <div className="py-6 text-center">
                     <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-50 text-emerald-600">

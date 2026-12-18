@@ -88,7 +88,7 @@ export function CommunityPartnersSection() {
     >
       <div className="mx-auto max-w-7xl space-y-14">
         {/* Nous rejoindre — Volunteer Recruitment */}
-        <div className="grid items-center gap-8 overflow-hidden rounded-[2rem] border border-white/90 bg-white/80 p-5 shadow-[0_18px_46px_rgba(31,41,55,0.07)] backdrop-blur-md sm:p-8 lg:grid-cols-12 lg:gap-12">
+        <div className="grid items-center gap-8 overflow-hidden rounded-[2rem] border border-sand-200/80 bg-[#F6F7FB]/80 p-5 shadow-[0_12px_34px_rgba(31,41,55,0.05)] sm:p-8 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
             <div className="overflow-hidden rounded-[1.5rem] bg-sand-100">
               <img
@@ -186,7 +186,7 @@ export function CommunityPartnersSection() {
               {[...PARTNERS, ...PARTNERS].map((partner, index) => (
                 <div
                   key={`${partner.name}-${index}`}
-                  className="flex h-20 w-40 shrink-0 items-center justify-center rounded-2xl border border-white/90 bg-white/85 px-5 py-3 shadow-xs backdrop-blur-sm transition-transform duration-300 hover:scale-[1.03]"
+                  className="flex h-20 w-40 shrink-0 items-center justify-center rounded-2xl border border-sand-200/80 bg-white px-5 py-3 shadow-xs transition-transform duration-300 hover:scale-[1.03]"
                 >
                   <img
                     src={partner.logo}

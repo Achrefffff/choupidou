@@ -127,7 +127,7 @@ export function WhyChoupidouSection() {
           {PILLARS.map((pillar) => (
             <article
               key={pillar.title}
-              className={`group flex flex-col justify-between rounded-[1.75rem] border border-white/90 bg-white/85 p-6 shadow-[0_14px_38px_rgba(31,41,55,0.06)] backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:bg-white/95 hover:shadow-[0_20px_48px_rgba(31,41,55,0.09)] sm:p-7 ${pillar.accentBorder}`}
+              className={`group flex flex-col justify-between rounded-[1.75rem] border border-sand-200/80 bg-white p-6 shadow-[0_10px_30px_rgba(31,41,55,0.05)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_42px_rgba(31,41,55,0.08)] sm:p-7 ${pillar.accentBorder}`}
             >
               <div>
                 <div className="flex items-center justify-between gap-3">
@@ -155,7 +155,7 @@ export function WhyChoupidouSection() {
         </div>
 
         {/* Wide Bottom Bento Card: 3-Step Flow */}
-        <div className="mt-5 overflow-hidden rounded-[2rem] border border-white/90 bg-gradient-to-br from-white/92 via-white/85 to-sand-100/80 p-6 shadow-[0_18px_46px_rgba(31,41,55,0.07)] backdrop-blur-xl sm:p-8 lg:p-10">
+        <div className="mt-5 overflow-hidden rounded-[2rem] border border-sand-200/80 bg-gradient-to-br from-[#F6F7FB] via-white to-[#EEF2FF]/45 p-6 shadow-[0_12px_36px_rgba(31,41,55,0.05)] sm:p-8 lg:p-10">
           <div className="flex flex-col justify-between gap-4 border-b border-sand-200/80 pb-6 sm:flex-row sm:items-end">
             <div>
               <p className="text-xs font-bold tracking-[0.14em] text-choupidou-blue uppercase">

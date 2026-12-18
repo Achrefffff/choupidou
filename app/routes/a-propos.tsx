@@ -148,7 +148,7 @@ export default function AProposPage() {
 
             {/* Clean Visual Timeline + Official Badge */}
             <div className="lg:col-span-6">
-              <div className="rounded-[2rem] border border-white/95 bg-white/85 p-6 shadow-[0_18px_46px_rgba(31,41,55,0.07)] backdrop-blur-md sm:p-8">
+              <div className="rounded-[2rem] border border-sand-200/90 bg-white p-6 shadow-[0_14px_38px_rgba(31,41,55,0.06)] sm:p-8">
                 <p className="text-xs font-bold tracking-[0.16em] text-choupidou-blue uppercase">
                   Notre parcours
                 </p>
@@ -237,7 +237,7 @@ export default function AProposPage() {
         aria-labelledby="equipe-heading"
         className="px-4 py-8 sm:px-6 sm:py-12"
       >
-        <div className="mx-auto grid max-w-7xl items-center gap-8 rounded-[2rem] border border-white/90 bg-white/80 p-6 shadow-[0_18px_46px_rgba(31,41,55,0.07)] backdrop-blur-md sm:p-8 lg:grid-cols-12 lg:gap-10">
+        <div className="mx-auto grid max-w-7xl items-center gap-8 rounded-[2rem] border border-sand-200/80 bg-[#F6F7FB]/80 p-6 shadow-[0_12px_34px_rgba(31,41,55,0.05)] sm:p-8 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-6">
             <p className="text-xs font-bold tracking-[0.16em] text-choupidou-coral uppercase">
               Une aventure humaine

@@ -46,7 +46,7 @@ const ACCENT_STYLES: Record<SubNavItem['accent'], string> = {
 };
 
 const FEATURED_STYLES: Record<MegaMenuConfig['featured']['tone'], string> = {
-  sand: 'bg-gradient-to-br from-sand-100 via-sand-50 to-[#FFF3DD] border-sand-200/80',
+  sand: 'bg-gradient-to-br from-[#F6F7FB] via-white to-[#EEF2FF] border-sand-200',
   blue: 'bg-gradient-to-br from-[#EEF2FF] via-[#F6F8FF] to-white border-[#DCE4FF]',
   pink: 'bg-gradient-to-br from-[#FCEBF3] via-[#FFF4F8] to-white border-[#FAD4E5]',
 };
@@ -630,8 +630,8 @@ export function Header({
             onMouseLeave={handleLeave}
             className={`flex items-center justify-between gap-4 rounded-full border px-4 py-2.5 transition-all duration-300 sm:px-5 ${
               scrolled
-                ? 'border-sand-200/90 bg-white/90 shadow-[0_12px_36px_rgba(31,41,55,0.09)] backdrop-blur-xl'
-                : 'border-white/80 bg-white/75 shadow-[0_8px_28px_rgba(31,41,55,0.05)] backdrop-blur-lg'
+                ? 'border-sand-200 bg-white/95 shadow-[0_12px_36px_rgba(31,41,55,0.09)] backdrop-blur-xl'
+                : 'border-sand-200/80 bg-white/95 shadow-[0_6px_22px_rgba(31,41,55,0.05)] backdrop-blur-lg'
             }`}
           >
             <BrandLogo logo={logo} shopName={shopName} />

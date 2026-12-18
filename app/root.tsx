@@ -12,7 +12,6 @@ import type {Route} from './+types/root';
 import './app.css';
 import Footer from './components/Footer';
 import Header from './components/Header';
-import SideRays from './components/SideRays';
 import {storefrontContext} from './lib/context';
 import {ROOT_SHOP_QUERY} from './lib/queries.server';
 import {shopifyMiddleware} from './lib/shopify.server';
@@ -75,44 +74,16 @@ export function Layout({children}: {children: React.ReactNode}) {
         <Meta />
         <Links />
       </head>
-      <body className="relative min-h-screen bg-sand-50 text-choupidou-ink antialiased">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none fixed inset-0 z-0 overflow-hidden"
-        >
-          <SideRays
-            rayColor1="#FFB84D"
-            rayColor2="#8EA6FF"
-            origin="top-right"
-            speed={2.5}
-            intensity={2}
-            spread={2}
-            density={5}
-            followMouse
-            blend={0.45}
-            sharpness={0.5}
-            tilt={0}
-            falloff={1.3}
-            glow={1}
-            saturation={1.15}
-            dust={0.2}
-            mouseInfluence={0.5}
-            intro
-            lightMode
-            opacity={0.9}
-          />
-        </div>
-        <div className="relative z-10">
-          <Header
-            shopName={rootData?.shopName ?? 'Choupidou'}
-            logo={rootData?.logo ?? SHOPIFY_CHOUPIDOU_LOGO}
-          />
-          {children}
-          <Footer
-            shopName={rootData?.shopName ?? 'Choupidou'}
-            logo={rootData?.logo ?? SHOPIFY_CHOUPIDOU_LOGO}
-          />
-        </div>
+      <body className="min-h-screen bg-white text-choupidou-ink antialiased">
+        <Header
+          shopName={rootData?.shopName ?? 'Choupidou'}
+          logo={rootData?.logo ?? SHOPIFY_CHOUPIDOU_LOGO}
+        />
+        {children}
+        <Footer
+          shopName={rootData?.shopName ?? 'Choupidou'}
+          logo={rootData?.logo ?? SHOPIFY_CHOUPIDOU_LOGO}
+        />
         <ScrollRestoration />
         <Scripts />
       </body>

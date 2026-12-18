@@ -28,12 +28,12 @@ export function Footer({shopName = 'Choupidou', logo = null}: FooterProps) {
   };
 
   return (
-    <footer className="relative mt-10 border-t border-sand-200/90 bg-white/75 backdrop-blur-lg">
+    <footer className="relative mt-10 border-t border-sand-200 bg-white">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:py-14">
         {/* Newsletter band */}
         <div
           id="newsletter"
-          className="flex flex-col justify-between gap-6 rounded-3xl border border-sand-200/90 bg-gradient-to-r from-sand-50 via-[#FFF6FA] to-[#F3F6FF] p-6 sm:p-8 lg:flex-row lg:items-center"
+          className="flex flex-col justify-between gap-6 rounded-3xl border border-sand-200/80 bg-gradient-to-r from-[#FCEBF3]/65 via-white to-[#EEF2FF]/70 p-6 sm:p-8 lg:flex-row lg:items-center"
         >
           <div className="max-w-xl">
             <p className="text-xs font-bold tracking-[0.16em] text-choupidou-pink uppercase">

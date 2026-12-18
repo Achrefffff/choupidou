@@ -151,7 +151,7 @@ export default function FaireUnDonPage() {
 
             {/* Right: Interactive 66% Donation Simulator */}
             <div className="lg:col-span-6">
-              <div className="rounded-[2rem] border border-white/95 bg-white/88 p-6 shadow-[0_20px_52px_rgba(31,41,55,0.09)] backdrop-blur-xl sm:p-8">
+              <div className="rounded-[2rem] border border-sand-200/90 bg-white p-6 shadow-[0_16px_44px_rgba(31,41,55,0.07)] sm:p-8">
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <div>
                     <h2 className="text-xl font-bold tracking-tight text-choupidou-ink sm:text-2xl">
